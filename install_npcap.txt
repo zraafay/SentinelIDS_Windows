@@ -1,0 +1,9 @@
+To run this application on Windows, you must install the following prerequisites:
+
+1. Npcap (Required for Scapy passive sniffing):
+   - Download Npcap from: https://npcap.com/#download
+   - During installation, make sure to check the box: "Install Npcap in WinPcap API-compatible Mode".
+
+2. Run as Administrator:
+   - WinDivert (pydivert) and Scapy require administrative privileges to bind to network interfaces.
+   - You MUST run your command prompt or IDE as an Administrator when launching `main.py`.
